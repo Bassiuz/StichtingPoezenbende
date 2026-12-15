@@ -124,3 +124,8 @@
   line-height: 1.7;
   white-space: pre-line;
 }
+
+/* Keep the header menu on one line next to the logo */
+.site-navbar .site-navigation .site-menu { white-space: nowrap; }
+.site-navbar .site-navigation .site-menu > li > a { padding: 5px 14px; }
+.site-navbar .site-logo a:hover { text-decoration: none; }
